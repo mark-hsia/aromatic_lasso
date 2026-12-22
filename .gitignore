@@ -17,3 +17,4 @@ __pycache__/
 state.json
 model.json
 report.md
+.manager.lock
