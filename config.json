@@ -1,0 +1,128 @@
+{
+  "target_T": 360,
+  "secondary_T": 280,
+  "target_col": "rho_dense_core",
+  "build_temps": [
+    280,
+    360
+  ],
+  "salt_tag": "hs500",
+  "z_mult": 20,
+  "max_active_runs": 7,
+  "max_batch": 6,
+  "per_backbone_cap": 2,
+  "wake_hours": 8,
+  "gpu_partition": "preempt_robust",
+  "pack_time": "2-00:00:00",
+  "max_retries": 2,
+  "test_variants": [
+    "WT",
+    "R2aroS",
+    "R3aroS",
+    "R2R3aroS",
+    "allAroSH",
+    "C404Y",
+    "h2SA",
+    "h3A",
+    "tau5_eps102",
+    "tau5_WT_ref",
+    "tau5_eps50",
+    "tau5_eps55",
+    "tau5_eps60",
+    "tau5_eps65",
+    "tau5_eps70",
+    "tau5_eps75",
+    "tau5_eps80",
+    "tau5_eps85",
+    "tau5_eps90",
+    "tau5_eps95"
+  ],
+  "backbones": [
+    "FUS_LCD",
+    "A1_LCD",
+    "TDP43_CTD",
+    "DDX4_N1"
+  ],
+  "finish": {
+    "stable_rounds": 3,
+    "coef_tol_frac": 0.1,
+    "lobo_tol_frac": 0.05,
+    "max_runs": 130,
+    "require_interactions": false,
+    "require_pair_model": true
+  },
+  "ref_T_candidates": [
+    360,
+    330,
+    300
+  ],
+  "condensed_ratio": 0.02,
+  "wt_replicates": 3,
+  "target_mode": "stickiness",
+  "pair_fraction": 0.34,
+  "pair_max_sep": 40,
+  "gpu_nodelist": "turing01",
+  "context_features": [],
+  "pair_context_features": [],
+  "eps_scale": 1.02,
+  "swaps": [
+    [
+      "A1_LCD",
+      "F69Y"
+    ],
+    [
+      "A1_LCD",
+      "F135Y"
+    ],
+    [
+      "TDP43_CTD",
+      "Y108F"
+    ],
+    [
+      "DDX4_N1",
+      "Y211F"
+    ]
+  ],
+  "margin_scales": [
+    0.95,
+    0.9,
+    0.85
+  ],
+  "margin_extend_step": 0.1,
+  "margin_max_weakening": 0.5,
+  "dissolved_ratio": 0.1,
+  "gpu_account": "robustelli",
+  "oligo": {
+    "conc_uM": [
+      5,
+      10,
+      20
+    ],
+    "length_ns": 3000,
+    "equil_ns": 500,
+    "frame_ps": 1000,
+    "ckpt_ns": 10,
+    "block_ns": 100,
+    "rc_nm": 0.8,
+    "nmin_contacts": 2,
+    "dt_ps": 0.01,
+    "friction_ps": 0.01,
+    "per_job": 15,
+    "seed": 1,
+    "timeout_h": 47
+  },
+  "singles_target": 12,
+  "spacer_campaign": true,
+  "spacer_backbones": [
+    "FUS_LCD",
+    "A1_LCD"
+  ],
+  "region_campaign": true,
+  "region_span": 25,
+  "region_gap": 40,
+  "region_margin_frac": 0.5,
+  "repeat_targets": 2,
+  "repeat_count": 1,
+  "margin_tol": 0.01,
+  "curve_max_weakening": 0.1
+}
